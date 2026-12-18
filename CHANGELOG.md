@@ -1,4 +1,4 @@
-# 3.1.0
+# 3.0.0
 
 - fix: migrate to material_ui
 
