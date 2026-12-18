@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:slide_countdown/slide_countdown.dart';
 import 'package:slide_countdown/src/utils/utils.dart';
 
@@ -76,7 +76,7 @@ abstract class BaseDigits extends StatelessWidget {
   /// The curve to use for the slide animation.
   /// Defaults to [Curves.linear].
   final Curve? slideAnimationCurve;
-  
+
   /// The position of the separator.
   final SeparatorPosition separatorPosition;
 }

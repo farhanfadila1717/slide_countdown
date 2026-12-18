@@ -1,3 +1,7 @@
+# 3.1.0
+
+- fix: migrate to material_ui
+
 # 3.0.0-dev.1
 
 - [feat: Major refactor deprecating streamDuration in favor of using a controller.](https://github.com/farhanfadila1717/slide_countdown/pull/83). Thanks to [nickolasdeluca](https://github.com/nickolasdeluca)

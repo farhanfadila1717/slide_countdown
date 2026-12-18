@@ -1,37 +1,22 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:slide_countdown/slide_countdown.dart';
 
-void main() {
-  runApp(const MyApp());
-}
-
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class ControlDurationExamplePage extends StatefulWidget {
+  const ControlDurationExamplePage({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: SlideCountdownPage(),
-    );
-  }
+  State<ControlDurationExamplePage> createState() =>
+      _ControlDurationExamplePageState();
 }
 
-class SlideCountdownPage extends StatefulWidget {
-  const SlideCountdownPage({super.key});
-
-  @override
-  State<SlideCountdownPage> createState() => _SlideCountdownPageState();
-}
-
-class _SlideCountdownPageState extends State<SlideCountdownPage> {
+class _ControlDurationExamplePageState
+    extends State<ControlDurationExamplePage> {
   late final SlideCountdownController _controller;
 
   @override
   void initState() {
     super.initState();
-    _controller = SlideCountdownController(
-      duration: const Duration(days: 2),
-    );
+    _controller = SlideCountdownController(duration: const Duration(days: 2));
   }
 
   @override
@@ -45,9 +30,7 @@ class _SlideCountdownPageState extends State<SlideCountdownPage> {
     final theme = Theme.of(context);
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Slide Countdown Page'),
-      ),
+      appBar: AppBar(title: const Text('Slide Countdown Page')),
       body: Center(
         child: Container(
           decoration: BoxDecoration(
@@ -77,14 +60,11 @@ class _SlideCountdownPageState extends State<SlideCountdownPage> {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   TextButton(
-                    onPressed: () => _controller.subtract(
-                      const Duration(seconds: 10),
-                    ),
+                    onPressed: () =>
+                        _controller.subtract(const Duration(seconds: 10)),
                     child: const Text('- 10 seconds'),
                   ),
-                  const SizedBox(
-                    width: 10,
-                  ),
+                  const SizedBox(width: 10),
                   FloatingActionButton.small(
                     child: const Icon(Icons.stop_rounded),
                     onPressed: () => _controller.stop(),
@@ -101,22 +81,18 @@ class _SlideCountdownPageState extends State<SlideCountdownPage> {
                     child: const Icon(Icons.refresh_rounded),
                     onPressed: () => _controller.reset(),
                   ),
-                  const SizedBox(
-                    width: 10,
-                  ),
+                  const SizedBox(width: 10),
                   TextButton(
-                    onPressed: () => _controller.add(
-                      const Duration(seconds: 10),
-                    ),
+                    onPressed: () =>
+                        _controller.add(const Duration(seconds: 10)),
                     child: const Text('+ 10 seconds'),
                   ),
                 ],
               ),
               const SizedBox(height: 20),
               ElevatedButton(
-                onPressed: () => _controller.setDuration(
-                  const Duration(hours: 1),
-                ),
+                onPressed: () =>
+                    _controller.setDuration(const Duration(hours: 1)),
                 child: const Text('Set Duration to 1 Hour'),
               ),
             ],

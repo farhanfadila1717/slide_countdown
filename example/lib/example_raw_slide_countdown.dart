@@ -1,20 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:slide_countdown/slide_countdown.dart';
-
-void main() => runApp(
-      const MyApp(),
-    );
-
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: ExampleRawSlideCountdown(),
-    );
-  }
-}
 
 const defaultDuration = Duration(days: 2, hours: 2, minutes: 30);
 
@@ -31,9 +16,7 @@ class _ExampleRawSlideCountdownState extends State<ExampleRawSlideCountdown> {
 
   @override
   void initState() {
-    controller = SlideCountdownController(
-      duration: defaultDuration,
-    );
+    controller = SlideCountdownController(duration: defaultDuration);
     super.initState();
   }
 
@@ -46,9 +29,7 @@ class _ExampleRawSlideCountdownState extends State<ExampleRawSlideCountdown> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Basic Example'),
-      ),
+      appBar: AppBar(title: const Text('Basic Example')),
       body: SizedBox.expand(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

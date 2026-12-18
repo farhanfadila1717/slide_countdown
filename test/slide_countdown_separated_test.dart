@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:slide_countdown/slide_countdown.dart';
 import 'package:slide_countdown/src/widgets/digit_separated_item.dart';
 

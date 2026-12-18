@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pausable_timer/pausable_timer.dart';
 import 'package:slide_countdown/src/data/config/config.dart';
 
